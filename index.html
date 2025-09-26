@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        <h1>
+            FORMULÁRIO
+        </h1>
+        <form action="enviado.html">     
+            <input id="input1" type="text" placeholder="Nome:">
+            <input id="input2" type="text" placeholder="Endereço:">
+            <input oninput="maskCep()" id="cep" type="text" placeholder="CEP: " maxlength="10">
+            <input oninput="maskCpf()" id="cpf" type="text" placeholder="CPF: " maxlength="13">
+            <input oninput="mascara_telefone()" id="telefone" type="text" placeholder="TELEFONE: " maxlength="14">
+            <input oninput="maskCnpj()" id="cnpj" type="text" placeholder="CNPJ: " maxlength="18">
+            <input oninput="maskCod()" id="input7" type="text" placeholder="CODIGO: " maxlength="20">
+            <input class="submit" type="submit">
+        </form>
+    </div>    
+</body>
+</html>
